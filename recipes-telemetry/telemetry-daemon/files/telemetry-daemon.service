@@ -1,0 +1,17 @@
+[Unit]
+Description=Service de telemetrie Zybo Z7-10
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/telemetry-daemon
+DynamicUser=yes
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
