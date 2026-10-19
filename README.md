@@ -75,6 +75,7 @@ dans `conf/layer.conf`.
 
 ### 4.2. Compilation
 
+Pour la copilation , voici les étapes 
 Initialiser l'environnement sur le poste Ubuntu :
 
 ```bash
@@ -128,8 +129,7 @@ Les traitements comprennent :
 - le comptage des trames reçues, perdues et invalides ;
 - la journalisation des résultats.
 
-Le code source de référence est `main.cpp`. Les identifiants utilisés
-dans ce fichier sont conservés sans traduction.
+Le code source de référence est `main.cpp`.
 
 ### 5.3. Service systemd
 
