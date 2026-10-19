@@ -55,7 +55,7 @@ La recette `telemetry-image.bb` étend `core-image-minimal` et installe
 le paquet `telemetry-daemon`. La recette applicative compile `main.cpp`
 avec la chaîne de compilation Yocto et installe le binaire dans
 `/usr/bin/telemetry-daemon`.
-<img width="803" height="739" alt="image" src="https://github.com/user-attachments/assets/b6f0f7ad-a1bb-4f22-8c68-6dcb18f6898e" />
+
 
 
 ## 4. Construction Yocto
