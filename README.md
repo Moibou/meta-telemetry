@@ -87,6 +87,8 @@ L'image Linux produite est nommée telemetry-image.
 
 
 *Figure 3 — Environnement de construction et couches utilisées pour la Zybo Z7-10.*
+
+
 <img width="1157" height="214" alt="Capture d’écran du 2026-10-31 21-57-50" src="https://github.com/user-attachments/assets/10960a78-cbe1-4826-8db9-e93aabdc0a58" />
 
 
