@@ -65,11 +65,11 @@ Zybo Z7-10 — Zynq-7010
 
 ## 3. Conception matérielle — Vivado
 
-La configuration matérielle a été réalisée sous Vivado à partir du bloc **ZYNQ7 Processing System**.
+La conception matérielle repose sur le bloc ZYNQ7 Processing System du SoC Zynq-7010, configuré sous Vivado pour la carte Zybo Z7-10.
 
-Les ressources du Processing System nécessaires au projet comprennent notamment la mémoire DDR, l'interface Ethernet et l'UART.
+Le Block Design présenté ci-dessous montre les interfaces externes DDR et FIXED_IO du Processing System. Les périphériques utilisés par Linux embarqué, notamment l'Ethernet et l'UART, sont configurés dans les paramètres internes du bloc Zynq.
 
-Le matériel configuré est exporté au format **XSA** pour être utilisé dans la suite du développement Linux embarqué.
+À l'issue de la configuration matérielle, le design est exporté au format XSA pour son intégration dans l'environnement de développement Linux embarqué.
 
 
 <img width="800" height="260" alt="lin1" src="https://github.com/user-attachments/assets/5a52e7bd-3f8e-4a71-b22e-a0e645c67be9" />
