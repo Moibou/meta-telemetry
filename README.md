@@ -71,9 +71,9 @@ Les ressources du Processing System nécessaires au projet comprennent notamment
 
 Le matériel configuré est exporté au format **XSA** pour être utilisé dans la suite du développement Linux embarqué.
 
-### Capture 1 — Block Design Vivado
 
-**[EMPLACEMENT CAPTURE — Block Design du projet Vivado]**
+<img width="800" height="260" alt="lin1" src="https://github.com/user-attachments/assets/5a52e7bd-3f8e-4a71-b22e-a0e645c67be9" />
+
 
 *Figure 1 — Configuration du Processing System Zynq-7010 sous Vivado.*
 
