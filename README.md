@@ -74,13 +74,13 @@ Le Block Design présenté ci-dessous montre les interfaces externes DDR et FIXE
 
 ## 4. Construction du Linux embarqué — Yocto Project
 
-Le système Linux destiné à la Zybo Z7-10 a été construit avec **Yocto Project, branche Scarthgap**.
+Le système Linux destiné à la Zybo Z7-10 a été construit avec Yocto Project, branche Scarthgap.
 
 L'environnement de construction s'appuie sur Poky et les couches nécessaires au support du processeur ARM et de la plateforme Xilinx.
 
-Une couche personnalisée, `meta-telemetry`, regroupe les recettes spécifiques à l'application.
+Une couche personnalisée, meta-telemetry, regroupe les recettes spécifiques à l'application.
 
-L'image Linux produite est nommée `telemetry-image`.
+L'image Linux produite est nommée telemetry-image.
 
 ### Capture 3 — Configuration de l'environnement Yocto
 
