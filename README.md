@@ -90,13 +90,9 @@ L'image Linux produite est nommée telemetry-image.
 
 ### Capture 4 — Construction de l'image avec BitBake
 
-Commande utilisée :
 
-```bash
-bitbake telemetry-image
-```
+<img width="1157" height="214" alt="Capture d’écran du 2026-10-31 21-57-50" src="https://github.com/user-attachments/assets/10960a78-cbe1-4826-8db9-e93aabdc0a58" />
 
-**[EMPLACEMENT CAPTURE — Compilation BitBake terminée]**
 
 *Figure 4 — Construction de l'image Linux personnalisée avec BitBake.*
 
