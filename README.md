@@ -82,9 +82,9 @@ Une couche personnalisée, meta-telemetry, regroupe les recettes spécifiques à
 
 L'image Linux produite est nommée telemetry-image.
 
-### Capture 3 — Configuration de l'environnement Yocto
 
-**[EMPLACEMENT CAPTURE — Configuration des couches Yocto / bblayers.conf]**
+<img width="627" height="413" alt="lin3" src="https://github.com/user-attachments/assets/7e6f5e29-d1ad-4574-a7ec-f5b997f48ff8" />
+
 
 *Figure 3 — Environnement de construction et couches utilisées pour la Zybo Z7-10.*
 
