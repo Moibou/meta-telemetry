@@ -125,9 +125,9 @@ meta-telemetry/
     └── simulator.py
 ```
 
-Le fichier `layer.conf` déclare la couche auprès de BitBake et précise sa compatibilité avec Scarthgap.
+Le fichier layer.conf déclare la couche auprès de BitBake et précise sa compatibilité avec Scarthgap.
 
-La recette `telemetry-daemon_1.0.bb` assure l'intégration de l'application et de son unité systemd dans l'image Linux.
+La recette telemetry-daemon_1.0.bb assure l'intégration de l'application et de son unité systemd dans l'image Linux.
 
 ## 6. Démarrage du système sur la Zybo Z7-10
 
