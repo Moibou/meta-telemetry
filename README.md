@@ -89,10 +89,17 @@ L'image Linux produite est nommée telemetry-image.
 *Figure 3 — Environnement de construction et couches utilisées pour la Zybo Z7-10.*
 
 
+
+
+
+
+
+
+
 <img width="1157" height="214" alt="Capture d’écran du 2026-10-31 21-57-50" src="https://github.com/user-attachments/assets/10960a78-cbe1-4826-8db9-e93aabdc0a58" />
 
 
-*Figure 4 — Construction de l'image Linux personnalisée avec BitBake.*
+*Figure 4 — Résultat de la construction Yocto : fichiers de l'image telemetry-image générés pour la Zybo Z7-10.*
 
 ## 5. Organisation de la couche `meta-telemetry`
 
