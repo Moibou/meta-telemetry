@@ -135,17 +135,6 @@ L'image Linux construite est déployée sur une carte SD utilisée pour démarre
 
 La console série UART permet de suivre le démarrage du système, d'accéder au terminal Linux et de vérifier les interfaces réseau et les services.
 
-### Capture 5 — Démarrage Linux
-
-**[EMPLACEMENT CAPTURE — Console UART après démarrage de Linux]**
-
-*Figure 5 — Démarrage de Linux embarqué sur la Zybo Z7-10.*
-
-### Capture 6 — Interface Ethernet
-
-**[EMPLACEMENT CAPTURE — Interface end0 et adresse IPv4 de la Zybo]**
-
-*Figure 6 — Configuration réseau de la carte utilisée pour les essais UDP.*
 
 ## 7. Développement de l'application C++17
 
