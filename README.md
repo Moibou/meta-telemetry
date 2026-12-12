@@ -129,20 +129,14 @@ Le fichier layer.conf déclare la couche auprès de BitBake et précise sa compa
 
 La recette telemetry-daemon_1.0.bb assure l'intégration de l'application et de son unité systemd dans l'image Linux.
 
-## 6. Démarrage du système sur la Zybo Z7-10
 
-L'image Linux construite est déployée sur une carte SD utilisée pour démarrer la Zybo.
-
-La console série UART permet de suivre le démarrage du système, d'accéder au terminal Linux et de vérifier les interfaces réseau et les services.
-
-
-## 7. Développement de l'application C++17
+## 6. Développement de l'application C++17
 
 L'application `telemetry-daemon` assure la réception et le traitement des trames de télémétrie.
 
 Elle utilise un socket UDP non bloquant et l'interface Linux **epoll** pour attendre les événements réseau sans effectuer de boucle d'interrogation active.
 
-### 7.1. Format des trames
+### 6.1. Format des trames
 
 Le protocole applicatif repose sur une trame binaire de **29 octets**.
 
@@ -161,7 +155,7 @@ Les champs numériques sont encodés en ordre réseau (*big-endian*). Les trois 
 
 Le CRC32 couvre les 25 premiers octets de la trame.
 
-### 7.2. Traitement des datagrammes
+### 6.2. Traitement des datagrammes
 
 Le démon effectue les opérations suivantes :
 
