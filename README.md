@@ -161,10 +161,10 @@ L'unité systemd permet son lancement au démarrage, son redémarrage en cas d'�
 
 *Figure 7 — Service de télémétrie exécuté sur la Zybo Z7-10.*
 
-### Capture 8 — Réception des mesures
+ Réception des mesures :
 
-**<img width="1448" height="264" alt="image" src="https://github.com/user-attachments/assets/968e902f-fb4d-419f-936c-aa2f0e8fded5" />
-**
+<img width="1448" height="264" alt="image" src="https://github.com/user-attachments/assets/968e902f-fb4d-419f-936c-aa2f0e8fded5" />
+
 
 *Figure 8 — Réception et décodage des trames UDP par telemetry-daemon sur la Zybo Z7-10 : 40 trames reçues, aucune perte et aucune trame invalide..*
 
