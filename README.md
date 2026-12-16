@@ -238,7 +238,8 @@ Cette observation confirme la réception des datagrammes par la pile UDP de Linu
 
 ### Capture 12 — Essai de charge
 
-**[EMPLACEMENT CAPTURE — Simulateur configuré avec 10 capteurs à 100 Hz]**
+<img width="340" height="121" alt="bba" src="https://github.com/user-attachments/assets/6df12ac7-d0e6-4394-bf4d-9b369b43266f" />
+
 
 *Figure 12 — Essai de réception UDP avec dix capteurs simulés.*
 
