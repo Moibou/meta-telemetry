@@ -213,9 +213,12 @@ Le scénario crc-invalide du simulateur Python permet de vérifier le mécanisme
 
 ### Capture 11 — Détection des pertes
 
-**[EMPLACEMENT CAPTURE — Compteur de trames perdues]**
+<img width="1437" height="242" alt="image" src="https://github.com/user-attachments/assets/d26359d2-26d2-447a-b74c-fdac255dde85" />
+
 
 *Figure 11 — Suivi des pertes de séquence par capteur.*
+
+Le scénario `perte` du simulateur Python permet de vérifier le suivi des numéros de séquence pour chaque capteur. Lors de cet essai, le simulateur a volontairement sauté la séquence 2 pour les deux capteurs. Le service `telemetry-daemon` a détecté ces interruptions et incrémenté le compteur `Perdues` jusqu'à 2. Les quatre trames transmises ont été reçues et décodées correctement, sans erreur d'intégrité (`Invalides=0`). Ce résultat confirme le bon fonctionnement du mécanisme de détection des trames manquantes.
 
 ### 9.2. Essai avec dix capteurs simulés
 
