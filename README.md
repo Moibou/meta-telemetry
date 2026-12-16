@@ -154,7 +154,7 @@ L'application est installée comme service Linux sous le nom `telemetry-daemon`.
 
 L'unité systemd permet son lancement au démarrage, son redémarrage en cas d'échec et l'application de restrictions de privilèges.
 
-État du service :
+## 7. État du service 
 
 <img width="792" height="211" alt="image" src="https://github.com/user-attachments/assets/71a7abd7-ecfc-4cca-85d6-f30dc477e461" />
 
