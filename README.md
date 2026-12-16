@@ -145,7 +145,7 @@ La console série UART permet de suivre le démarrage du système, d'accéder au
 
 *Figure 5 — Démarrage de Linux embarqué sur la Zybo Z7-10.*
 
-Cette figure confirme le démarrage du système Linux embarqué sur la Zybo Z7-10 et l'accès à la console série UART. La commande `uname -a` identifie le noyau Linux 6.18.10-xilinx exécuté sur l'architecture ARM 32 bits (`armv7l`). Le fichier `/etc/os-release` confirme l'utilisation de la distribution Poky 5.0.21, issue de Yocto Project dans sa branche Scarthgap. Ces informations permettent de vérifier que le système déployé correspond à l'environnement logiciel prévu pour le projet.
+Cette figure confirme le démarrage du système Linux embarqué sur la Zybo Z7-10 et l'accès à la console série UART. La commande uname -a identifie le noyau Linux 6.18.10-xilinx exécuté sur l'architecture ARM 32 bits (armv7l). Le fichier /etc/os-release confirme l'utilisation de la distribution Poky 5.0.21, issue de Yocto Project dans sa branche Scarthgap. Ces informations permettent de vérifier que le système déployé correspond à l'environnement logiciel prévu pour le projet.
 
 
 <img width="651" height="154" alt="image" src="https://github.com/user-attachments/assets/6e53b98c-63c9-4d48-bd2c-89dccd688bee" />
