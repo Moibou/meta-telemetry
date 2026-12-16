@@ -262,7 +262,8 @@ Ces relevés ne représentent pas des valeurs maximales mesurées pendant la cha
 
 ### Capture 14 — CPU et mémoire
 
-**[EMPLACEMENT CAPTURE — Relevé des ressources du service]**
+<img width="621" height="212" alt="image" src="https://github.com/user-attachments/assets/549d9964-aa23-4283-bccc-13468bff655b" />
+
 
 *Figure 14 — Observation de la consommation CPU et mémoire après l'essai.*
 
