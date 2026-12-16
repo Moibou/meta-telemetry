@@ -243,7 +243,8 @@ Un essai de charge a été réalisé avec dix capteurs virtuels émettant chacun
 Un nouvel essai de charge a été réalisé avec dix capteurs virtuels émettant chacun à une fréquence cible de 100 Hz pendant 30 secondes. Le simulateur Python a envoyé 29 360 trames UDP, soit un débit moyen effectif de 978,7 trames/s. Ces résultats sont proches de ceux de l'essai initial et illustrent le débit d'émission obtenu dans cette configuration.
 ### Capture 13 — Compteurs réseau
 
-**[EMPLACEMENT CAPTURE — Compteur UDP InDatagrams avant/après l'essai]**
+<img width="958" height="152" alt="image" src="https://github.com/user-attachments/assets/f7156bbb-cd9b-46cb-a3b7-812f06c51535" />
+
 
 *Figure 13 — Relevé des datagrammes reçus par la pile réseau Linux.*
 
