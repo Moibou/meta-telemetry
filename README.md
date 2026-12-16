@@ -143,9 +143,9 @@ La console série UART permet de suivre le démarrage du système, d'accéder au
 
 *Figure 5 — Démarrage de Linux embarqué sur la Zybo Z7-10.*
 
-### Capture 6 — Interface Ethernet
 
-**[EMPLACEMENT CAPTURE — Interface end0 et adresse IPv4 de la Zybo]**
+<img width="651" height="154" alt="image" src="https://github.com/user-attachments/assets/6e53b98c-63c9-4d48-bd2c-89dccd688bee" />
+
 
 *Figure 6 — Configuration réseau de la carte utilisée pour les essais UDP.*
 ### 7.3. Intégration systemd
