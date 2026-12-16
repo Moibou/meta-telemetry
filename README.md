@@ -88,7 +88,7 @@ L'image Linux produite est nommée telemetry-image.
 
 *Figure 3 — Environnement de construction et couches utilisées pour la Zybo Z7-10.*
 
-
+La figure 3 présente le fichier de configuration `bblayers.conf` utilisé pour construire le système Linux embarqué. Il référence les couches de base de Poky, les couches de support de l'architecture ARM et de la plateforme Xilinx, ainsi que la couche personnalisée `meta-telemetry`. Cette dernière contient les recettes nécessaires à l'intégration de l'application de télémétrie dans l'image Linux. Cette configuration permet à BitBake de prendre en compte l'ensemble des composants logiciels nécessaires à la construction du système destiné à la Zybo Z7-10.
 
 
 
@@ -100,6 +100,7 @@ L'image Linux produite est nommée telemetry-image.
 
 
 *Figure 4 — Résultat de la construction Yocto : fichiers de l'image telemetry-image générés pour la Zybo Z7-10.*
+La figure 4 présente les fichiers générés à l'issue de la construction de l'image `telemetry-image` avec Yocto Project. Le répertoire de déploiement contient notamment l'image du système de fichiers, les archives associées et une image destinée à la carte SD (`.wic.qemu-sd`). La présence de ces fichiers confirme que les artefacts nécessaires au déploiement du système Linux embarqué ont été produits pour la cible Zybo Z7-10.
 
 ## 5. Organisation de la couche `meta-telemetry`
 
