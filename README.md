@@ -233,7 +233,7 @@ Un essai a été réalisé avec dix capteurs virtuels, configurés à 100 Hz cha
 | Débit moyen effectif | 978,7 trames/s |
 
 Un essai de charge a été réalisé avec dix capteurs virtuels émettant chacun à une fréquence cible de 100 Hz pendant 30 secondes. Le simulateur Python a envoyé 29 360 trames UDP, soit un débit moyen effectif de 978,7 trames/s. Ces résultats montrent que le simulateur a généré un trafic proche de 1 000 trames par seconde à destination de la Zybo Z7-10. La réception par la pile réseau Linux sera examinée séparément à partir des compteurs UDP.
-### Capture 12 — Essai de charge
+### Essai de charge
 
 <img width="340" height="121" alt="bba" src="https://github.com/user-attachments/assets/6df12ac7-d0e6-4394-bf4d-9b369b43266f" />
 
@@ -241,7 +241,7 @@ Un essai de charge a été réalisé avec dix capteurs virtuels émettant chacun
 *Figure 12 — Essai de réception UDP avec dix capteurs simulés.*
 
 Un nouvel essai de charge a été réalisé avec dix capteurs virtuels émettant chacun à une fréquence cible de 100 Hz pendant 30 secondes. Le simulateur Python a envoyé 29 360 trames UDP, soit un débit moyen effectif de 978,7 trames/s. Ces résultats sont proches de ceux de l'essai initial et illustrent le débit d'émission obtenu dans cette configuration.
-### Capture 13 — Compteurs réseau
+### Compteurs réseau
 
 <img width="958" height="152" alt="image" src="https://github.com/user-attachments/assets/f7156bbb-cd9b-46cb-a3b7-812f06c51535" />
 
@@ -260,12 +260,13 @@ Les observations ponctuelles effectuées après l'essai ont donné les valeurs s
 
 Ces relevés ne représentent pas des valeurs maximales mesurées pendant la charge.
 
-### Capture 14 — CPU et mémoire
+### CPU et mémoire
 
-<img width="621" height="212" alt="image" src="https://github.com/user-attachments/assets/549d9964-aa23-4283-bccc-13468bff655b" />
-
+<img width="653" height="133" alt="image" src="https://github.com/user-attachments/assets/8fee9bd0-df55-4bdb-8757-892a5e62b13e" />
 
 *Figure 14 — Observation de la consommation CPU et mémoire après l'essai.*
+
+Un relevé ponctuel des ressources système a été effectué sur la Zybo Z7-10 à l'aide de la commande `top`. Le processus `telemetry-daemon` présentait une utilisation CPU de 0 % et une taille de mémoire virtuelle (VSZ) de 3 520 Ko au moment de l'observation. Ces valeurs correspondent à un instant précis et ne représentent pas les consommations maximales du service pendant l'essai de charge.
 
 ## 10. Bilan technique
 
