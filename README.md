@@ -100,6 +100,7 @@ La figure 3 présente le fichier de configuration `bblayers.conf` utilisé pour 
 
 
 *Figure 4 — Résultat de la construction Yocto : fichiers de l'image telemetry-image générés pour la Zybo Z7-10.*
+
 La figure 4 présente les fichiers générés à l'issue de la construction de l'image `telemetry-image` avec Yocto Project. Le répertoire de déploiement contient notamment l'image du système de fichiers, les archives associées et une image destinée à la carte SD (`.wic.qemu-sd`). La présence de ces fichiers confirme que les artefacts nécessaires au déploiement du système Linux embarqué ont été produits pour la cible Zybo Z7-10.
 
 ## 5. Organisation de la couche `meta-telemetry`
