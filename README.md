@@ -154,9 +154,10 @@ L'application est installée comme service Linux sous le nom `telemetry-daemon`.
 
 L'unité systemd permet son lancement au démarrage, son redémarrage en cas d'échec et l'application de restrictions de privilèges.
 
-### Capture 7 — État du service
+État du service
 
-**[EMPLACEMENT CAPTURE — systemctl status telemetry-daemon]**
+<img width="792" height="211" alt="image" src="https://github.com/user-attachments/assets/71a7abd7-ecfc-4cca-85d6-f30dc477e461" />
+
 
 *Figure 7 — Service de télémétrie exécuté sur la Zybo Z7-10.*
 
