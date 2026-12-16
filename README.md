@@ -130,44 +130,23 @@ Le fichier layer.conf déclare la couche auprès de BitBake et précise sa compa
 La recette telemetry-daemon_1.0.bb assure l'intégration de l'application et de son unité systemd dans l'image Linux.
 
 
-## 6. Développement de l'application C++17
+## 6. Démarrage du système sur la Zybo Z7-10
 
-L'application `telemetry-daemon` assure la réception et le traitement des trames de télémétrie.
+L'image Linux construite est déployée sur une carte SD utilisée pour démarrer la Zybo.
 
-Elle utilise un socket UDP non bloquant et l'interface Linux **epoll** pour attendre les événements réseau sans effectuer de boucle d'interrogation active.
+La console série UART permet de suivre le démarrage du système, d'accéder au terminal Linux et de vérifier les interfaces réseau et les services.
 
-### 6.1. Format des trames
+### Capture 5 — Démarrage Linux
 
-Le protocole applicatif repose sur une trame binaire de **29 octets**.
+**[EMPLACEMENT CAPTURE — Console UART après démarrage de Linux]**
 
-| Champ | Taille |
-|---|---:|
-| Identifiant du capteur | 1 octet |
-| Numéro de séquence | 4 octets |
-| Horodatage | 8 octets |
-| Température | 4 octets |
-| Vitesse | 4 octets |
-| Accélération | 4 octets |
-| CRC32 | 4 octets |
-| **Total** | **29 octets** |
+*Figure 5 — Démarrage de Linux embarqué sur la Zybo Z7-10.*
 
-Les champs numériques sont encodés en ordre réseau (*big-endian*). Les trois mesures sont représentées en virgule flottante IEEE 754 simple précision.
+### Capture 6 — Interface Ethernet
 
-Le CRC32 couvre les 25 premiers octets de la trame.
+**[EMPLACEMENT CAPTURE — Interface end0 et adresse IPv4 de la Zybo]**
 
-### 6.2. Traitement des datagrammes
-
-Le démon effectue les opérations suivantes :
-
-1. Vérification de la longueur exacte du datagramme.
-2. Calcul et comparaison du CRC32.
-3. Extraction de l'identifiant du capteur, de la séquence, de l'horodatage et des mesures.
-4. Comparaison de la séquence reçue avec la dernière séquence acceptée pour le capteur concerné.
-5. Mise à jour des compteurs de trames reçues, perdues et invalides.
-6. Écriture des résultats dans le journal du service.
-
-Le suivi des séquences est indépendant pour chaque identifiant de capteur.
-
+*Figure 6 — Configuration réseau de la carte utilisée pour les essais UDP.*
 ### 7.3. Intégration systemd
 
 L'application est installée comme service Linux sous le nom `telemetry-daemon`.
