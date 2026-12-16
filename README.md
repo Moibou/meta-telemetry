@@ -209,6 +209,8 @@ Les scénarios du simulateur permettent d'exercer les mécanismes de validation 
 
 *Figure 10 — Détection d'une erreur d'intégrité.*
 
+Le scénario `crc-invalide` du simulateur Python permet de vérifier le mécanisme de contrôle d'intégrité des trames UDP. Lors de ce test, des trames contenant un CRC32 incorrect ont été envoyées à la Zybo Z7-10. Le service `telemetry-daemon` a détecté ces erreurs et rejeté les trames concernées, comme le montrent les messages « Trame rejetee : CRC32 incorrect » dans les journaux systemd. Ce résultat confirme le bon fonctionnement de la vérification du CRC32 avant le traitement des mesures.
+
 ### Capture 11 — Détection des pertes
 
 **[EMPLACEMENT CAPTURE — Compteur de trames perdues]**
