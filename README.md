@@ -138,7 +138,8 @@ La console série UART permet de suivre le démarrage du système, d'accéder au
 
 ### Capture 5 — Démarrage Linux
 
-**[EMPLACEMENT CAPTURE — Console UART après démarrage de Linux]**
+<img width="943" height="316" alt="image" src="https://github.com/user-attachments/assets/7729a12c-76f0-4ba1-91c6-456417a788b3" />
+
 
 *Figure 5 — Démarrage de Linux embarqué sur la Zybo Z7-10.*
 
