@@ -243,6 +243,7 @@ Cette observation confirme la réception des datagrammes par la pile UDP de Linu
 
 *Figure 12 — Essai de réception UDP avec dix capteurs simulés.*
 
+Un nouvel essai de charge a été réalisé avec dix capteurs virtuels émettant chacun à une fréquence cible de 100 Hz pendant 30 secondes. Le simulateur Python a envoyé 29 360 trames UDP, soit un débit moyen effectif de 978,7 trames/s. Ces résultats sont proches de ceux de l'essai initial et illustrent le débit d'émission obtenu dans cette configuration.
 ### Capture 13 — Compteurs réseau
 
 **[EMPLACEMENT CAPTURE — Compteur UDP InDatagrams avant/après l'essai]**
