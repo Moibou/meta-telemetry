@@ -145,11 +145,15 @@ La console série UART permet de suivre le démarrage du système, d'accéder au
 
 *Figure 5 — Démarrage de Linux embarqué sur la Zybo Z7-10.*
 
+Cette figure confirme le démarrage du système Linux embarqué sur la Zybo Z7-10 et l'accès à la console série UART. La commande `uname -a` identifie le noyau Linux 6.18.10-xilinx exécuté sur l'architecture ARM 32 bits (`armv7l`). Le fichier `/etc/os-release` confirme l'utilisation de la distribution Poky 5.0.21, issue de Yocto Project dans sa branche Scarthgap. Ces informations permettent de vérifier que le système déployé correspond à l'environnement logiciel prévu pour le projet.
+
 
 <img width="651" height="154" alt="image" src="https://github.com/user-attachments/assets/6e53b98c-63c9-4d48-bd2c-89dccd688bee" />
 
 
 *Figure 6 — Configuration réseau de la carte utilisée pour les essais UDP.*
+
+La figure 6 présente la configuration de l'interface Ethernet `end0` de la Zybo Z7-10. L'interface est active (`UP`, `LOWER_UP`) et possède l'adresse IPv4 `192.168.50.2/24`. Cette configuration permet la communication avec le PC utilisé pour les essais, configuré à l'adresse `192.168.50.1/24` sur le même sous-réseau. Elle constitue la liaison réseau utilisée pour transmettre les trames UDP du simulateur Python vers le service `telemetry-daemon`.
 ### 7.3. Intégration systemd
 
 L'application est installée comme service Linux sous le nom `telemetry-daemon`.
