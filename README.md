@@ -191,7 +191,7 @@ Simulateur Python :
 <img width="364" height="280" alt="image" src="https://github.com/user-attachments/assets/c2c848f6-aab3-4ab9-8b68-444e7d24b248" />
 
 
-igure 9 — Exécution du simulateur Python sous Windows : scénario normal, 2 capteurs à 2 Hz, 40 trames UDP envoyées vers la Zybo Z7-10.
+figure 9 — Exécution du simulateur Python sous Windows : scénario normal, 2 capteurs à 2 Hz, 40 trames UDP envoyées vers la Zybo Z7-10.
 
 
 ## 9. Validation expérimentale
