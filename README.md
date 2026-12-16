@@ -188,9 +188,10 @@ Le simulateur permet de reproduire les conditions d'émission sans utiliser de c
 
 Simulateur Python :
 
-**[EMPLACEMENT CAPTURE — Exécution du simulateur sous Windows]**
+<img width="364" height="280" alt="image" src="https://github.com/user-attachments/assets/c2c848f6-aab3-4ab9-8b68-444e7d24b248" />
 
-<img width="373" height="279" alt="image" src="https://github.com/user-attachments/assets/ce7ed168-0b6c-4deb-8c54-85d986e180f8" />
+
+igure 9 — Exécution du simulateur Python sous Windows : scénario normal, 2 capteurs à 2 Hz, 40 trames UDP envoyées vers la Zybo Z7-10.
 
 
 ## 9. Validation expérimentale
