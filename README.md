@@ -168,6 +168,8 @@ L'unité systemd permet son lancement au démarrage, son redémarrage en cas d'�
 
 *Figure 8 — Réception et décodage des trames UDP par telemetry-daemon sur la Zybo Z7-10 : 40 trames reçues, aucune perte et aucune trame invalide..*
 
+Les journaux du service `telemetry-daemon` confirment la réception et le décodage des trames UDP transmises par le simulateur Python. Lors de cet essai, deux capteurs simulés ont envoyé 40 trames au total, toutes reçues et traitées par la Zybo Z7-10. Les mesures de température, de vitesse et d'accélération sont correctement extraites des messages binaires. Les compteurs `Perdues=0` et `Invalides=0` confirment qu'aucune perte de séquence ni aucune trame invalide n'a été détectée pendant cet essai.
+
 ## 8. Simulateur Python
 
 Un simulateur de capteurs a été développé en Python pour produire les trames utilisées lors des essais.
