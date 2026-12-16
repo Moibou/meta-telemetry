@@ -247,6 +247,7 @@ Un nouvel essai de charge a été réalisé avec dix capteurs virtuels émettant
 
 
 *Figure 13 — Relevé des datagrammes reçus par la pile réseau Linux.*
+Un essai complémentaire a été réalisé pour vérifier la réception des datagrammes UDP par la pile réseau Linux de la Zybo Z7-10. Le simulateur Python a envoyé 20 trames UDP à partir de deux capteurs virtuels. Le compteur `InDatagrams`, consulté dans `/proc/net/snmp`, est passé de 29 484 à 29 504, soit une augmentation de 20 datagrammes. Le compteur `InErrors` est resté à zéro. Cette observation confirme la réception des 20 datagrammes par la pile UDP Linux pendant cet essai. Elle ne constitue pas, à elle seule, une mesure du nombre de trames validées par le démon.
 
 ### 9.3. Ressources système
 
