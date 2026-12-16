@@ -224,18 +224,15 @@ Le scénario `perte` du simulateur Python permet de vérifier le suivi des numé
 
 Un essai a été réalisé avec dix capteurs virtuels, configurés à 100 Hz chacun, pendant 30 secondes.
 
-| Paramètre | Essai initial | Nouvel essai (capture 12) |
-|---|---:|---:|
-| Nombre de capteurs | 10 | 10 |
-| Fréquence par capteur | 100 Hz | 100 Hz |
-| Durée | 30 s | 30 s |
-| Trames émises | 29 550 | 29 360 |
-| Débit moyen effectif | 985 trames/s | 978,7 trames/s |
+| Paramètre | Valeur |
+|---|---:|
+| Nombre de capteurs | 10 |
+| Fréquence par capteur | 100 Hz |
+| Durée | 30 s |
+| Trames émises | 29 360 |
+| Débit moyen effectif | 978,7 trames/s |
 
-Pendant cet essai, le compteur réseau Linux `InDatagrams` a augmenté de **29 550 datagrammes**.
-
-Cette observation confirme la réception des datagrammes par la pile UDP de Linux pendant l'essai. Elle ne constitue pas, à elle seule, une mesure du nombre de trames validées par le démon.
-
+Un essai de charge a été réalisé avec dix capteurs virtuels émettant chacun à une fréquence cible de 100 Hz pendant 30 secondes. Le simulateur Python a envoyé 29 360 trames UDP, soit un débit moyen effectif de 978,7 trames/s. Ces résultats montrent que le simulateur a généré un trafic proche de 1 000 trames par seconde à destination de la Zybo Z7-10. La réception par la pile réseau Linux sera examinée séparément à partir des compteurs UDP.
 ### Capture 12 — Essai de charge
 
 <img width="340" height="121" alt="bba" src="https://github.com/user-attachments/assets/6df12ac7-d0e6-4394-bf4d-9b369b43266f" />
