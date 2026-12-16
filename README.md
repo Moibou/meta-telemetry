@@ -224,13 +224,13 @@ Le scénario `perte` du simulateur Python permet de vérifier le suivi des numé
 
 Un essai a été réalisé avec dix capteurs virtuels, configurés à 100 Hz chacun, pendant 30 secondes.
 
-| Paramètre | Valeur |
-|---|---:|
-| Nombre de capteurs | 10 |
-| Fréquence par capteur | 100 Hz |
-| Durée | 30 s |
-| Trames émises | 29 550 |
-| Débit moyen effectif | 985 trames/s |
+| Paramètre | Essai initial | Nouvel essai (capture 12) |
+|---|---:|---:|
+| Nombre de capteurs | 10 | 10 |
+| Fréquence par capteur | 100 Hz | 100 Hz |
+| Durée | 30 s | 30 s |
+| Trames émises | 29 550 | 29 360 |
+| Débit moyen effectif | 985 trames/s | 978,7 trames/s |
 
 Pendant cet essai, le compteur réseau Linux `InDatagrams` a augmenté de **29 550 datagrammes**.
 
