@@ -186,11 +186,12 @@ Trois scénarios de test sont prévus :
 
 Le simulateur permet de reproduire les conditions d'émission sans utiliser de capteurs physiques.
 
-### Capture 9 — Simulateur Python
+Simulateur Python :
 
 **[EMPLACEMENT CAPTURE — Exécution du simulateur sous Windows]**
 
-*Figure 9 — Génération et émission des trames UDP par le simulateur.*
+<img width="373" height="279" alt="image" src="https://github.com/user-attachments/assets/ce7ed168-0b6c-4deb-8c54-85d986e180f8" />
+
 
 ## 9. Validation expérimentale
 
