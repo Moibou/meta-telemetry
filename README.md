@@ -136,7 +136,7 @@ L'image Linux construite est déployée sur une carte SD utilisée pour démarre
 
 La console série UART permet de suivre le démarrage du système, d'accéder au terminal Linux et de vérifier les interfaces réseau et les services.
 
-### Capture 5 — Démarrage Linux
+
 
 <img width="943" height="316" alt="image" src="https://github.com/user-attachments/assets/7729a12c-76f0-4ba1-91c6-456417a788b3" />
 
