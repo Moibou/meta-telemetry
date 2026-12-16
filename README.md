@@ -202,9 +202,10 @@ Les essais ont été réalisés sur la Zybo Z7-10 avec le système Linux et le d
 
 Les scénarios du simulateur permettent d'exercer les mécanismes de validation du protocole : contrôle CRC32, vérification des séquences et comptage des trames invalides ou manquantes.
 
-### Capture 10 — Contrôle CRC32
 
-**[EMPLACEMENT CAPTURE — Rejet d'une trame avec CRC32 invalide]**
+
+<img width="726" height="316" alt="image" src="https://github.com/user-attachments/assets/d09b1728-ba88-4ea0-abad-05039cc1387a" />
+
 
 *Figure 10 — Détection d'une erreur d'intégrité.*
 
